@@ -1,0 +1,11 @@
+# Secrets and local config
+.env
+backend/.env
+firmware/aeron_esp32/secrets.h
+frontend/.env
+# Build / deps
+node_modules/
+dist/
+__pycache__/
+.venv/
+.pytest_cache/
